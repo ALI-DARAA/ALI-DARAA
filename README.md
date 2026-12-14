@@ -7,7 +7,7 @@ I've been working with computers since I was about 9.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### 📌 Projects
-- **[DOOZ](https://github.com/ALI-DARAA/DOOZ-)**: a two-player Tic-Tac-Toe game in the terminal, with player names, a random starter draw and game logs.
+- **[DOOZ](https://github.com/ALI-DARAA/DOOZ-)**: a two-player game in the terminal, with player names, a random starter draw and game logs.
 
 This profile is where I keep track of my projects and my progress.
 
