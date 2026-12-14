@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm ALI DARA 👋
 
-<!--
-**ALI-DARAA/ALI-DARAA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇮🇷 18 years old, from Karaj, Iran.
+I've been working with computers since I was about 9.
 
-Here are some ideas to get you started:
+### 🛠 Skills
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Projects
+- **DOOZ**: a two-player Tic-Tac-Toe game in the terminal, with player names, a random starter draw and game logs.
+
+This profile is where I keep track of my projects and my progress.
+
+### 📫 Contact
+- Telegram: [@ali_dadaa](https://t.me/ali_dadaa)
+- Email: [alidaraa1388@gmail.com](mailto:alidaraa1388@gmail.com)
+
+---
+
+<div dir="rtl">
+
+## سلام، من علی دارا هستم 👋
+
+۱۸ سالمه، از کرج، ایران.
+از حدود ۹ سالگی با کامپیوتر کار می‌کنم.
+
+### 🛠 مهارت‌ها
+- پایتون
+
+### 📌 پروژه‌ها
+- **دوز**: بازی دو نفره توی ترمینال، با اسم بازیکن‌ها، قرعه‌کشی برای شروع و ثبت تاریخچه‌ی بازی.
+
+اینجا پروژه‌ها و مسیر پیشرفتم رو ثبت می‌کنم.
+
+</div>
